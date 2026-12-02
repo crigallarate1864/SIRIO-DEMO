@@ -96,3 +96,11 @@ da **Restituzione con guasto**. Nel secondo percorso la descrizione del difetto
   ultima pratica e ultimo utilizzatore, da apporre sul presidio.
 La segnalazione alimenta anche la campanella del passaggio consegne.
 Tutti i nominativi contenuti nella demo sono inventati.
+
+## Aggiornamento 2 dicembre 2026 — Credenziali personali e colori pastello
+
+- **Gestione volontari** (visibile a Owner e Responsabile): creazione di un account didattico individuale `cognome.nome` da nome, cognome, ruolo e sede. L'Owner può creare anche Responsabili; il Responsabile può creare solo Utilizzatori nella propria sede.
+- Password provvisoria casuale generata dal browser, visualizzata alla creazione e da sostituire obbligatoriamente al primo accesso. Possibilità di rigenerare una password provvisoria, disabilitare/riabilitare l'account e configurare le autorizzazioni per il singolo account.
+- Ogni utente può cambiare la propria password dalla voce **Cambia password**.
+- Ripristinati i pulsanti pastello della home: verde per nuova pratica, azzurro per restituzione, arancione per incassi, lilla per QR.
+- **Importante:** GitHub Pages è una DEMO statica. I nuovi account e le loro password di prova rimangono nel *localStorage del singolo browser* per 24 ore; non vengono condivisi tra postazioni e non costituiscono accessi sicuri. Non creare account con nomi o credenziali reali. Per la versione operativa serve il software sul server, con password memorizzate solo in forma hash.

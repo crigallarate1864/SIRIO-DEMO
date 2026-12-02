@@ -27,3 +27,17 @@
 .metric-row{margin:10px 0 16px}.metric-row .hrow{font-size:12px;gap:12px;flex-wrap:wrap}.metric-row .hrow span{color:var(--muted)}.metric-track{height:8px;border-radius:20px;background:#e6edf3;overflow:hidden;margin-top:8px}.metric-track span{height:100%;display:block;background:linear-gradient(90deg,#326e98,#87b6d2);border-radius:20px}.stat strong{font-variant-numeric:tabular-nums}
 
 .permission-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px;border-bottom:1px solid #dfe7ef}.permission-switch{display:flex;align-items:center;gap:7px}.permission-switch input{width:20px;height:20px;accent-color:#276b98}.permission-row:last-child{border-bottom:0}
+
+/* Ripristino della palette pastello: azioni principali chiare e distinguibili. */
+.btn.primary{background:#dceffc;border-color:#bad9ec;color:#174965}
+.btn.primary:hover:not(:disabled){background:#cae6f8;border-color:#9fc6e1;color:#15405a}
+.quick button:nth-child(1){background:#e2f5ea;border-color:#bee6ce;color:#195a42}
+.quick button:nth-child(2){background:#e5efff;border-color:#c4d8f6;color:#214c7b}
+.quick button:nth-child(3){background:#fff1df;border-color:#f1ddbd;color:#875b25}
+.quick button:nth-child(4){background:#f2eafb;border-color:#ddd0f4;color:#68468d}
+.quick button:hover{filter:brightness(.978)}
+.btn.soft{background:#e5f2fb;border-color:#c7e1f2;color:#1b5b81}
+.btn.green{background:#e6f7ed;border-color:#c9e8d5;color:#226044}
+.btn.warn{background:#fff0e4;border-color:#f1dac6;color:#92532e}
+#change-password-screen[hidden]{display:none!important}
+#change-password-screen .field-group{margin:12px 0}
