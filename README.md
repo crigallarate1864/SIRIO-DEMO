@@ -68,3 +68,9 @@ Per avere una visione autentica multiutente su più computer serve la versione S
 - Etichette DYMO 57 × 32 mm, QR o barcode Code 39, codice univoco e CRI Gallarate. Impostare il formato e la scala al 100% nel driver e verificare una stampa di prova.
 - Il profilo **owner** dispone del menu **Testo privacy stampe**. Può modificare la dicitura inserita in fondo al facsimile cliente, con firma. La dicitura è salvata solo nella memoria locale dello stesso browser (24 ore), non è sincronizzata.
 - Nessun dato reale e nessuna firma raccolta digitalmente nella DEMO. La formula deve essere validata prima di una versione operativa.
+
+## Aggiornamento anagrafiche (02/12/2026)
+
+La DEMO ora chiede e permette di modificare: nominativo, tipo documento (Carta d’identità, Passaporto, Patente civile), numero documento, codice fiscale, email, telefono e indirizzo. I dati facoltativi mancanti mostrano un avviso da confermare; tipo/numero del documento sono richiesti. La pagina **Anagrafiche** consente la gestione autonoma dei nominativi fittizi.
+
+**Non inserire dati reali:** lo spazio demo non è un archivio clinico né un ambiente sicuro per i dati personali. I dati sono locali nel browser.
