@@ -51,3 +51,13 @@ Il QR generato senza dipendenze esterne è QR versione 1, correzione L e support
 ## Privacy e loghi
 
 I loghi appartengono ai rispettivi titolari e non sono inclusi in alcuna licenza generica per il riutilizzo. Le immagini vengono utilizzate qui per la demo specifica del Comitato e **non sono state modificate**.
+
+## Statistiche e registro attività (aggiornamento 02/12/2026)
+
+- **Responsabile e Owner**: nuova voce **Statistiche**. Noleggi per singolo presidio e categoria, media effettiva dei giorni di detenzione dei presìdi riconsegnati, presìdi più e meno richiesti (inclusi mai noleggiati), prestiti gratuiti separati, rientri, ritardi, incassi e oblazioni dimostrative. Filtro per periodo e per sede attiva.
+- **Solo Owner**: voce **Registro attività**. Riepilogo degli accessi e delle pagine consultate, operazioni e verifiche non superate, con elenco eventi per profilo.
+- **Limite imprescindibile di GitHub Pages**: i dati e l'audit non sono centralizzati. Il registro vede solamente gli eventi prodotti **sullo stesso browser**, non le attività dei volontari su altri dispositivi. Gli eventi sono nel localStorage locale con scadenza massima di 24 ore; non vengono inviati in rete.
+- La DEMO usa **esclusivamente nomi, pratiche e importi inventati**. Non inserire dati personali reali o documenti.
+- Gli errori e le visite delle pagine sono informazioni per supporto/formazione, non graduatorie di produttività.
+
+Per avere una visione autentica multiutente su più computer serve la versione SIRIO con backend autenticato e database centralizzato. In un ambiente operativo occorrono informativa, accessi limitati, politica di conservazione dei log e verifica di conformità privacy/lavoro prima di attivare forme di monitoraggio nominativo.

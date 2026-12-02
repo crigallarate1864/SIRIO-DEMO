@@ -22,3 +22,6 @@
 .login-cri{display:block;width:182px;max-height:70px;object-fit:contain;object-position:left;margin-top:17px}
 .active-role{font-size:12px;font-weight:750;color:var(--navy);background:#e8f0f8;border-radius:20px;padding:8px 11px;white-space:nowrap}
 @media (max-width:760px){.topbar{align-items:flex-start;flex-wrap:wrap}.top-tools{flex-wrap:wrap}.active-role{max-width:150px;overflow:hidden;text-overflow:ellipsis}.login-card{padding:24px}.login-brand img{max-width:120px}}
+
+/* Statistiche gestionali */
+.metric-row{margin:10px 0 16px}.metric-row .hrow{font-size:12px;gap:12px;flex-wrap:wrap}.metric-row .hrow span{color:var(--muted)}.metric-track{height:8px;border-radius:20px;background:#e6edf3;overflow:hidden;margin-top:8px}.metric-track span{height:100%;display:block;background:linear-gradient(90deg,#326e98,#87b6d2);border-radius:20px}.stat strong{font-variant-numeric:tabular-nums}
