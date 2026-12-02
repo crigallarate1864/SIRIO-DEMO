@@ -20,7 +20,7 @@ La password `owmer01` rispetta esattamente il testo richiesto (non è `owner01`)
 - Ricerca delle pratiche, apertura di nuove pratiche con più presìdi e scadenze autonome.
 - Restituzioni parziali, note, campanella dei passaggi di consegne e riepilogo stampabile.
 - Registro incassi **dimostrativo**, con checklist POS/cassa, facsimili grafici delle ricevute, incassi e oblazioni separati.
-- Stampa di etichette **25 × 13 mm** con scelta della tipologia tramite menu a tendina, identificativo e dicitura "CRI Gallarate", in QR Code oppure barcode Code 39.
+- Stampa di etichette **57 × 32 mm** con scelta della tipologia tramite menu a tendina, identificativo e dicitura "CRI Gallarate", in QR Code oppure barcode Code 39.
 - Memorizzazione temporanea, **solo nel browser dell'operatore**, con `localStorage` e scadenza fissa dopo 24 ore. Pulsante per cancellare immediatamente tutte le prove.
 
 ## Importante: cosa NON fa
@@ -61,3 +61,10 @@ I loghi appartengono ai rispettivi titolari e non sono inclusi in alcuna licenza
 - Gli errori e le visite delle pagine sono informazioni per supporto/formazione, non graduatorie di produttività.
 
 Per avere una visione autentica multiutente su più computer serve la versione SIRIO con backend autenticato e database centralizzato. In un ambiente operativo occorrono informativa, accessi limitati, politica di conservazione dei log e verifica di conformità privacy/lavoro prima di attivare forme di monitoraggio nominativo.
+
+
+## Aggiornamento 02/12/2026 — Etichette e testo privacy
+
+- Etichette DYMO 57 × 32 mm, QR o barcode Code 39, codice univoco e CRI Gallarate. Impostare il formato e la scala al 100% nel driver e verificare una stampa di prova.
+- Il profilo **owner** dispone del menu **Testo privacy stampe**. Può modificare la dicitura inserita in fondo al facsimile cliente, con firma. La dicitura è salvata solo nella memoria locale dello stesso browser (24 ore), non è sincronizzata.
+- Nessun dato reale e nessuna firma raccolta digitalmente nella DEMO. La formula deve essere validata prima di una versione operativa.
