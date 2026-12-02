@@ -25,3 +25,5 @@
 
 /* Statistiche gestionali */
 .metric-row{margin:10px 0 16px}.metric-row .hrow{font-size:12px;gap:12px;flex-wrap:wrap}.metric-row .hrow span{color:var(--muted)}.metric-track{height:8px;border-radius:20px;background:#e6edf3;overflow:hidden;margin-top:8px}.metric-track span{height:100%;display:block;background:linear-gradient(90deg,#326e98,#87b6d2);border-radius:20px}.stat strong{font-variant-numeric:tabular-nums}
+
+.permission-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px;border-bottom:1px solid #dfe7ef}.permission-switch{display:flex;align-items:center;gap:7px}.permission-switch input{width:20px;height:20px;accent-color:#276b98}.permission-row:last-child{border-bottom:0}

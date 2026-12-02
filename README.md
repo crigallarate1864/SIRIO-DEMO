@@ -74,3 +74,25 @@ Per avere una visione autentica multiutente su più computer serve la versione S
 La DEMO ora chiede e permette di modificare: nominativo, tipo documento (Carta d’identità, Passaporto, Patente civile), numero documento, codice fiscale, email, telefono e indirizzo. I dati facoltativi mancanti mostrano un avviso da confermare; tipo/numero del documento sono richiesti. La pagina **Anagrafiche** consente la gestione autonoma dei nominativi fittizi.
 
 **Non inserire dati reali:** lo spazio demo non è un archivio clinico né un ambiente sicuro per i dati personali. I dati sono locali nel browser.
+
+## Permessi individuali — aggiornamento del 2 dicembre 2026
+
+La schermata **Permessi utenti** è accessibile con i profili `owner` e `responsabile`.
+Permette di attivare/disattivare per **singolo utente e sede** i poteri operativi
+relativi ad anagrafiche, pratiche, restituzioni, proroghe, incassi, note,
+magazzino/etichette e solleciti. Owner può gestire Responsabile e Utilizzatore;
+Responsabile solo Utilizzatore e senza concedere poteri che egli stesso non possiede.
+Gestione account, tariffari, dismissioni, privacy e audit non sono delegabili.
+Nella demo le autorizzazioni sono **solo un esercizio locale**: restano nella memoria
+browser per 24 ore e non hanno efficacia su altri dispositivi o su SIRIO operativo.
+
+### Restituzione con guasto
+
+Nella pratica due pulsanti differenti distinguono **Restituzione regolare**
+da **Restituzione con guasto**. Nel secondo percorso la descrizione del difetto
+è obbligatoria e vengono mostrati due documenti diversi:
+* ricevuta da consegnare al cliente;
+* cartello di manutenzione (interno) con difetto, codice presidio,
+  ultima pratica e ultimo utilizzatore, da apporre sul presidio.
+La segnalazione alimenta anche la campanella del passaggio consegne.
+Tutti i nominativi contenuti nella demo sono inventati.
