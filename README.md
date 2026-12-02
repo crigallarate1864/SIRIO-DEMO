@@ -104,3 +104,7 @@ Tutti i nominativi contenuti nella demo sono inventati.
 - Ogni utente può cambiare la propria password dalla voce **Cambia password**.
 - Ripristinati i pulsanti pastello della home: verde per nuova pratica, azzurro per restituzione, arancione per incassi, lilla per QR.
 - **Importante:** GitHub Pages è una DEMO statica. I nuovi account e le loro password di prova rimangono nel *localStorage del singolo browser* per 24 ore; non vengono condivisi tra postazioni e non costituiscono accessi sicuri. Non creare account con nomi o credenziali reali. Per la versione operativa serve il software sul server, con password memorizzate solo in forma hash.
+
+
+### Aggiornamento indirizzi e volontari (2 dicembre 2026)
+Nelle nuove pratiche e nelle anagrafiche: campi distinti per Città/Comune, Toponimo (elenco), Indirizzo e N. civico. Gli indirizzi già memorizzati in forma libera non sono suddivisi automaticamente. La voce **Anagrafiche volontari** è disponibile a Owner e Responsabile; il Responsabile può gestire solo account di Utente per le proprie sedi nella DEMO.
