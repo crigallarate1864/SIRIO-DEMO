@@ -1,0 +1,53 @@
+# SIRIO — Laboratorio online (versione DEMO)
+
+**Croce Rossa Italiana — Comitato di Gallarate**
+
+Questa directory contiene **esclusivamente la demo didattica**, pronta per GitHub Pages: HTML, CSS, JavaScript e due loghi utilizzati nella versione originale. Non contiene backend, archivi Access/SQLite, esportazioni Excel, anagrafiche vere, chiavi o documenti riservati. Contiene tre credenziali ESCLUSIVAMENTE DIDATTICHE, pubbliche nel codice client.
+
+## Accessi della DEMO (non validi per il gestionale reale)
+
+| Username | Password DEMO | Ruolo dimostrativo |
+| --- | --- | --- |
+| `owner` | `owmer01` | Super Owner, tutte le funzioni |
+| `responsabile` | `resp01` | Responsabile, pratiche, incassi e generazione etichette |
+| `utente` | `ute01` | Utilizzatore, pratiche e incassi; magazzino solo consultazione |
+
+La password `owmer01` rispetta esattamente il testo richiesto (non è `owner01`). Poiché GitHub Pages è statico, **questi accessi non rappresentano sicurezza**: chiunque può leggere i codici di accesso nei file pubblici. Non impiegarli in alcun sistema reale. Il login scade dopo cinque minuti di inattività e non memorizza la password immessa. Ogni account usa una cache separata nel browser, per 24 ore; utenti e dispositivi diversi non si sincronizzano.
+
+## Funzioni disponibili
+
+- 12 pratiche iniziali con **nominativi interamente fittizi** e tre sedi.
+- Ricerca delle pratiche, apertura di nuove pratiche con più presìdi e scadenze autonome.
+- Restituzioni parziali, note, campanella dei passaggi di consegne e riepilogo stampabile.
+- Registro incassi **dimostrativo**, con checklist POS/cassa, facsimili grafici delle ricevute, incassi e oblazioni separati.
+- Stampa di etichette **25 × 13 mm** con scelta della tipologia tramite menu a tendina, identificativo e dicitura "CRI Gallarate", in QR Code oppure barcode Code 39.
+- Memorizzazione temporanea, **solo nel browser dell'operatore**, con `localStorage` e scadenza fissa dopo 24 ore. Pulsante per cancellare immediatamente tutte le prove.
+
+## Importante: cosa NON fa
+
+Questa demo non è il gestionale operativo. Non comunica con il server OVHcloud, non invia email, non acquisisce documenti, non comanda POS o registratori di cassa, non emette documenti fiscali, non sincronizza più dispositivi e non gestisce i dati degli assistiti reali.
+
+La cache è **locale a un solo browser/dispositivo e separata per account demo**. Se più persone provano la demo sullo stesso browser e sullo stesso profilo, possono vedere le prove precedenti fino a ripristino/scadenza. Su postazioni condivise è consigliato usare un profilo privato/incognito o premere **Ripristina casi iniziali** prima di lasciare la postazione.
+
+**Non inserire nominativi, codici fiscali, email, telefoni, fotografie o informazioni sanitarie reali.**
+
+## Pubblicazione su GitHub Pages
+
+1. Il repository pubblico [`crigallarate1864/SIRIO-DEMO`](https://github.com/crigallarate1864/SIRIO-DEMO) è già stato creato. Per consentire all'app GitHub collegata a ChatGPT di caricare i file, aprire [l'installazione dell'app](https://github.com/settings/installations/155954533), configurare **Repository access** includendo `SIRIO-DEMO` e salvare. Non caricare mai lo ZIP riservato del gestionale.
+2. Carica **solo i file di questa cartella** alla radice del nuovo repository, mantenendo le sottocartelle `assets/` e `.github/workflows/`.
+3. In `Settings → Pages`, seleziona come fonte **GitHub Actions**. La pipeline `.github/workflows/pages.yml` pubblicherà la demo quando viene eseguita sul ramo `main`.
+4. Apri l'URL GitHub Pages confermato da GitHub (in genere `https://NOME-ACCOUNT.github.io/SIRIO-DEMO/`).
+
+Se la pubblicazione via Actions non è disponibile, usa `Settings → Pages → Deploy from a branch`, scegli `main` e `/ (root)`. È un'alternativa, non un'ulteriore configurazione da eseguire contemporaneamente.
+
+Il sito funziona anche aprendo `index.html` localmente, se il browser consente `localStorage` in quella modalità. Per una verifica più affidabile, usa GitHub Pages oppure un piccolo server HTTP locale.
+
+## Codici e stampa
+
+L'etichetta segue lo schema **TRE LETTERE TIPOLOGIA — NUMERO — TRE LETTERE SEDE**: es. `CAR-021-GAL`. I codici devono essere univoci nel sistema operativo: la demo mostra solo un controllo locale e non può riservare numeri nel gestionale vero.
+
+Il QR generato senza dipendenze esterne è QR versione 1, correzione L e supporta fino a 25 caratteri alfanumerici; il barcode è Code 39. In stampa seleziona **dimensione effettiva 100%**, nessun adattamento, e collauda con la stampante e lo scanner utilizzati dal Comitato.
+
+## Privacy e loghi
+
+I loghi appartengono ai rispettivi titolari e non sono inclusi in alcuna licenza generica per il riutilizzo. Le immagini vengono utilizzate qui per la demo specifica del Comitato e **non sono state modificate**.
