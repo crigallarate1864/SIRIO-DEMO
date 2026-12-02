@@ -1,0 +1,19 @@
+# SIRIO DEMO must never contain real user or financial records.
+*.db
+*.sqlite
+*.sqlite3
+*.mdb
+*.accdb
+*.xls
+*.xlsx
+*.csv
+*.pdf
+*.zip
+*.pem
+*.key
+.env
+.env.*
+DATI_ORIGINALI_DRIVE/
+archivio_privato/
+__pycache__/
+.pytest_cache/

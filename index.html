@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#102e52" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; connect-src 'none'" />
+  <title>SIRIO — Laboratorio online | CRI Gallarate</title>
+  <link rel="icon" href="assets/CRI_GALLARATE_LOGO_ORIGINALE.png" />
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="qrgen.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div class="demo-ribbon" role="note"><strong>AMBIENTE FORMATIVO</strong> · Solo dati inventati · Non inserire dati personali reali · Nessun incasso effettivo</div>
+  <section id="login-screen" class="login-screen" aria-labelledby="login-title">
+    <div class="login-card">
+      <div class="login-brand"><img src="assets/SIRIO_LOGO_DEFINITIVO.png" alt="SIRIO" /><span>AMBIENTE FORMATIVO</span></div>
+      <h1 id="login-title">Accesso al laboratorio</h1>
+      <p>Entra con il tuo profilo di esercitazione. Le pratiche sono inventate e le prove si conservano soltanto su questo dispositivo.</p>
+      <form id="login-form" autocomplete="off">
+        <div class="field-group"><label for="login-username">Utente</label><input id="login-username" class="field" name="username" type="text" spellcheck="false" autocomplete="username" required placeholder="Nome utente" /></div>
+        <div class="field-group"><label for="login-password">Password</label><input id="login-password" class="field" name="password" type="password" autocomplete="off" required placeholder="Password demo" /></div>
+        <p id="login-error" class="login-error" role="alert" hidden>Credenziali demo non valide.</p>
+        <button type="submit" class="btn primary login-submit">Accedi a SIRIO DEMO</button>
+      </form>
+      <div class="login-privacy">Non inserire nominativi, codici fiscali o informazioni reali. Questo accesso è una simulazione, non un sistema di autenticazione sicuro.</div>
+      <img class="login-cri" src="assets/CRI_GALLARATE_LOGO_ORIGINALE.png" alt="Croce Rossa Italiana – Comitato di Gallarate" />
+    </div>
+  </section>
+  <div class="shell" id="app-shell" hidden>
+    <aside class="sidebar" aria-label="Navigazione">
+      <div class="brand"><img src="assets/SIRIO_LOGO_DEFINITIVO.png" alt="SIRIO" /><small>Sistema Integrato di Registrazione ed Inventario Ortopedici</small></div>
+      <nav id="navigation"></nav>
+      <div class="sidebar-footer"><img src="assets/CRI_GALLARATE_LOGO_ORIGINALE.png" alt="Croce Rossa Italiana – Comitato di Gallarate" /><small>Laboratorio didattico<br />Versione web senza server</small></div>
+    </aside>
+    <main class="main">
+      <header class="topbar"><div><div class="eyebrow">CRI GALLARATE · AMBIENTE DEMO</div><h1 id="page-title">Panoramica</h1></div><div class="top-tools"><span class="active-role" id="active-role" aria-label="Utente corrente"></span><button id="logout" class="btn tiny" type="button">Esci</button><label class="site-picker"><span>Sede</span><select id="site"></select></label><button id="bell" class="icon-btn" type="button" title="Note e passaggio di consegne" aria-label="Notifiche">🔔<b id="bell-count" hidden>0</b></button></div></header>
+      <div class="privacy-warning" id="cache-note">Le modifiche delle prove vengono conservate esclusivamente in questo browser per un massimo di 24 ore.</div>
+      <section id="content" aria-live="polite"></section>
+    </main>
+  </div>
+  <dialog id="modal" aria-labelledby="modal-title"><div class="modal-head"><h2 id="modal-title"></h2><button class="icon-btn" id="close-modal" aria-label="Chiudi finestra" type="button">×</button></div><div id="modal-body"></div></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
